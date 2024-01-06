@@ -1,0 +1,100 @@
+/* Global Styles */
+html {
+    min-height: 70%; 
+}
+body {
+    font-family: Arial, sans-serif;
+	color: #ffffff;
+	background: #000 url(bg.png); /* Фоновый цвет и фоновый рисунок*/
+	background-attachment: fixed; /* Фон страницы фиксируется */
+	background-repeat: no-repeat; /* Изображение повторяется по горизонтали */
+    margin-right: 10px;
+    padding: 0;
+	-webkit-background-size: cover;
+	-moz-background-size: cover;
+	background-size: cover;
+}
+
+.container {
+    max-width: 960px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+/* Header */
+header {
+	text-align: center;
+    background-color: #333;
+    color: #fff;
+    padding: 20px;
+	border-radius: 10px;
+}
+
+header h1 {
+    margin: 0;
+}
+
+
+nav ul li {
+    float: left;
+}
+
+nav ul li a {
+    display: block;
+    padding: 10px 20px;
+    color: #333;
+    text-decoration: none;
+}
+
+nav ul li a:hover {
+    background-color: #ddd;
+}
+
+/* Main Content */
+main {
+    margin-top: 20px;
+}
+
+section {
+    margin-bottom: 20px;
+}
+
+section h2 {
+    margin-top: 0;
+}
+
+.highlight {
+    background-color: #000000;
+    padding: 3px;
+}
+
+.button {
+    display: inline-block;
+    padding: 5px 20px;
+    background-color: #333;
+    color: #fff;
+    text-decoration: none;
+    border-radius: 7px;
+}
+
+.button:hover {
+    background-color: #555;
+	border-radius: 2px;
+	padding: 6px 21px;
+}
+
+.picture{
+	height: 500px;
+	width: 700px;
+	padding: 5px 5px;
+	background-color: #ffffff;
+	border-radius: 2px;
+}
+
+/* Footer */
+footer {
+    background-color: #333;
+    color: #fff;
+    padding: 90px;
+    text-align: center;
+}
